@@ -1,0 +1,17 @@
+{
+  "name": "fact-slot-cas",
+  "version": "0.1.0",
+  "description": "Optimistic concurrency at slot granularity: version the subject and predicate slot rather than the row, merge concurrent inserts deterministically, and force retries to re-derive from a fresh read.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "keywords": ["concurrency", "optimistic-locking", "compare-and-set", "memory", "facts", "knowledge", "crdt"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nradawg/fact-slot-cas.git" },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "@types/node": "^26.1.2", "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
